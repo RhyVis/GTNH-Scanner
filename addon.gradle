@@ -1,0 +1,9 @@
+apply plugin: 'org.jetbrains.kotlin.jvm'
+apply plugin: 'com.google.devtools.ksp'
+apply plugin: 'com.github.gmazzo.buildconfig'
+
+buildConfig {
+    packageName("rhynia.scanner")
+    buildConfigField('String', 'MODVER', "\"${project.modVersion}\"")
+    useKotlinOutput { topLevelConstants = true }
+}

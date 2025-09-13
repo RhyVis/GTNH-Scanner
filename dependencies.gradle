@@ -1,0 +1,4 @@
+dependencies {
+    implementation(elytraModpackVersion.gtnhdev("Forgelin"))
+    implementation(elytraModpackVersion.gtnhdev("GT5-Unofficial"))
+}
